@@ -15,7 +15,7 @@
   "type": "module",
   "dependencies": {
     "@hono/node-server": "^2.1.8",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@resvg/resvg-js": "^2.6.2",
     "hono": "^4.13.18",
     "tweetnacl": "^1.0.3",
